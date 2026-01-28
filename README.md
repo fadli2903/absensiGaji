@@ -85,3 +85,8 @@ Aplikasi ini mencakup:
 - Setiap class domain memiliki minimal 3 atribut private
 - Semua atribut diakses melalui getter/setter (enkapsulasi)
 - Program menggunakan komentar JavaDoc untuk dokumentasi
+
+
+## mahasiswa
+Nama: Fadli Septian Sutaryana  
+NIM: 24552011314
